@@ -1,0 +1,15 @@
+{
+  "name": "design-easy",
+  "description": "Catálogo da Synco com o plugin do Design Easy.",
+  "owner": {
+    "name": "Synco",
+    "url": "https://bysynco.com"
+  },
+  "plugins": [
+    {
+      "name": "design-easy",
+      "source": "./design-easy",
+      "description": "Marcas e peças do Design Easy no Claude, salvas no painel da sua conta."
+    }
+  ]
+}
