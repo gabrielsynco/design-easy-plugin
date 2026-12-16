@@ -31,3 +31,7 @@ Para desconectar a sua conta, rode `claude mcp logout plugin:design-easy:design-
 ## Acesso
 
 O plugin é gratuito. O que o Claude pode fazer segue a sua conta e o plano do seu ambiente no Design Easy: sem um plano que permita criar, o Claude recebe o aviso e nada é feito. O uso do Claude conta no seu próprio plano do Claude.
+
+## Privacidade e termos
+
+O plugin conecta o Claude ao servidor do Design Easy em `https://designeasy.com.br/mcp`. O que o Design Easy guarda e como você pede a exclusão está na [política de privacidade](https://designeasy.com.br/privacidade). O uso segue os [termos de uso](https://designeasy.com.br/termos).
