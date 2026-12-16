@@ -5,7 +5,7 @@ description: Cria, revisa e ajusta peças estáticas de marcas cadastradas no De
 
 # Criar peças no Design Easy
 
-O Design Easy guarda as marcas da pessoa e salva cada peça no painel dela, com as versões e os retornos. Tudo passa pelas ferramentas do servidor `design-easy`. Se elas não aparecerem, peça para a pessoa entrar com a conta do Design Easy em `/mcp`.
+O Design Easy guarda as marcas da pessoa e salva cada peça no painel dela, com as versões e os retornos. Tudo passa pelas ferramentas do servidor `design-easy`. Se elas não aparecerem, a conta ainda não foi conectada: peça para a pessoa entrar com a conta do Design Easy em `/mcp`, ou rodar `claude mcp login plugin:design-easy:design-easy` no terminal e abrir uma conversa nova. Não tente criar a peça por outro caminho.
 
 ## Antes da primeira peça da conversa
 

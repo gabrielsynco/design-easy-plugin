@@ -6,12 +6,27 @@ O plugin traz duas coisas: o conector do Design Easy, já configurado, e a habil
 
 ## Instalar no Claude Code
 
+No terminal:
+
 ```
-/plugin marketplace add gabrielsynco/design-easy-plugin
-/plugin install design-easy@design-easy
+claude plugin marketplace add gabrielsynco/design-easy-plugin
+claude plugin install design-easy@design-easy
+claude mcp login plugin:design-easy:design-easy
 ```
 
-Depois, em `/mcp`, entre com a sua conta do Design Easy. Se você já adicionou o Design Easy como conector no claude.ai, ele já aparece no Claude Code, e o plugin acrescenta a habilidade.
+O último comando abre o navegador. Entre com a sua conta Google (no primeiro acesso, a conta do Design Easy é criada na hora) e clique em **Permitir**. A conexão vale para todas as pastas e conversas do Claude Code, e o acesso se renova sozinho. Para conferir, `claude mcp list` mostra o Design Easy como conectado.
+
+Dentro do Claude Code, o caminho é o mesmo: `/plugin marketplace add gabrielsynco/design-easy-plugin`, `/plugin install design-easy@design-easy` e depois `/mcp`, escolhendo `plugin:design-easy:design-easy`.
+
+Conta nova ainda não tem ambiente, que é onde ficam as marcas. Crie o primeiro em https://designeasy.com.br/novo-ambiente. Até lá, o Claude avisa isso quando você pedir uma peça.
+
+Se você também conectou o Design Easy no claude.ai, o Claude Code usa só um dos dois, porque eles apontam para o mesmo endereço: no terminal vale o do plugin, e na extensão do VS Code vale o do claude.ai. Os dois dão o mesmo acesso.
+
+## Atualizar e desconectar
+
+Para atualizar o plugin, rode `claude plugin marketplace update design-easy` e `claude plugin update design-easy@design-easy`, e abra uma conversa nova.
+
+Para desconectar a sua conta, rode `claude mcp logout plugin:design-easy:design-easy`.
 
 ## Acesso
 
